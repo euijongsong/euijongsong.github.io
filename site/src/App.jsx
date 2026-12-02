@@ -4,7 +4,7 @@ import { DAG, Unobserved } from './Graphs.jsx';
 
 const labUrl='https://sites.google.com/view/gwpark/home?authuser=0';
 const publications=[
-  {title:'Identifiability of Measurement-Error Variance in Errors-in-Variables Regression',authors:['Donguk Shin','Seunghwan Noh','Euijong Song','Gunwoong Park'],venue:'Journal of the American Statistical Association · Accepted, to appear 2027',links:[]},
+  {title:'Identifiability of Measurement-Error Variance in Error-in-Variables Regression',authors:['Donguk Shin','Seunghwan Noh','Euijong Song','Gunwoong Park'],venue:'Journal of the American Statistical Association · Published online 2026',links:[['Journal','https://doi.org/10.1080/01621459.2026.2766219']]},
   {title:'Discrete Score Matching Enables Causal Discovery from Count Data',authors:['Euijong Song','Hyewon Park','Gunwoong Park'],venue:'ICLR 2027 · Submitted',links:[['arXiv','https://arxiv.org/abs/2609.39326'],['OpenReview','https://openreview.net/forum?id=5zpTIz2Lly']]},
   {title:'Local Fisher Information Enables Sparse Causal Discovery',authors:['Euijong Song','Byeongguk Kang','Donghyeon Lee','Gunwoong Park'],venue:'ICLR 2027 · Submitted',links:[['arXiv','https://arxiv.org/abs/2610.04291'],['OpenReview','https://openreview.net/forum?id=80MLEzgw9M']]},
   {title:'Causal Discovery from Quantile Separation',authors:['Euijong Song','Donguk Shin','Gunwoong Park'],venue:'ICLR 2027 · Submitted',links:[['OpenReview','https://openreview.net/forum?id=3klNF8Ee7s']]},
