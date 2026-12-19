@@ -66,16 +66,15 @@ export function App() {
     <header><h1>Euijong Song <span lang="ko">송의종</span></h1></header><main>
     <div className="hero"><section id="about" tabIndex="-1" className="biography" aria-label="About Euijong Song">
       <p>I’m a Ph.D. student in statistics at Seoul National University and a member of the <a className="inline-link" href={labUrl} target="_blank" rel="noreferrer">Causal AI Lab</a>, where I’m advised by <span className="keep-together">Professor Gunwoong Park.</span></p>
-      <div id="research" tabIndex="-1" aria-label="Research interests"><p>My research focuses on making <span className="keep-together">non-identifiable</span> statistical objects identifiable under realistic assumptions. I study structural causal models beyond additive noise and develop <span className="keep-together">deep-learning</span> methods for causal discovery.</p>
-      <p>Recently, I’ve also been interested in identifiability in measurement error models.</p></div>
+      <div id="research" tabIndex="-1" aria-label="Research interests"><p>My research focuses on making <span className="keep-together">non-identifiable</span> quantities, such as causal graphs and <span className="keep-together">measurement-error</span> variances, identifiable under realistic assumptions. I study structural causal models beyond additive noise and develop <span className="keep-together">deep-learning</span> methods for causal discovery.</p></div>
     </section><DAG observed={observed} onObserve={observeU}/></div>
     <section id="papers" tabIndex="-1" className="papers" aria-labelledby="papers-title"><div className="section-heading"><h2 id="papers-title">Papers</h2></div>
       {publications.map(paper=><Paper key={paper.title} paper={paper}/>)}
     </section>
     <section id="cv" className="lower-section" tabIndex="-1" aria-labelledby="cv-title"><h2 id="cv-title">CV</h2><h3>Education</h3>
       <dl className="cv-list"><div><dt>2024 – Present</dt><dd>Ph.D. Student, Statistics, Seoul National University<small>Integrated M.S.–Ph.D. program · <a className="inline-link" href={labUrl} target="_blank" rel="noreferrer">Causal AI Lab</a><br/>Advisor: Professor Gunwoong Park</small></dd></div><div><dt>2019 – 2024</dt><dd>B.S. in Life Sciences, Konkuk University</dd></div></dl>
-      <h3>Projects</h3><dl className="cv-list"><div><dt>2024</dt><dd>Mountain Accident Risk Zone Prediction<small>Korean National Fire Agency</small></dd></div></dl>
-      <h3>Talks</h3><dl className="cv-list"><div><dt>2025</dt><dd>Outlier-Robust Approach for High-dimensional Linear Structural Equation Models<small>Kyushu University / SNU Statistics DS Workshop</small></dd></div><div><dt>2025</dt><dd>Outlier Robust Causal Discovery<small>LG Electronics CTO Seminar for Research Engineers</small></dd></div></dl>
+      <h3>Projects</h3><dl className="cv-list"><div><dt>2024</dt><dd>Mountain Accident Risk Zone Prediction<small>National Fire Agency of Korea</small></dd></div></dl>
+      <h3>Talks</h3><dl className="cv-list"><div><dt>2025</dt><dd>Outlier-Robust Approach for High-Dimensional Linear Structural Equation Models<small>Kyushu University / SNU Statistics DS Workshop</small></dd></div><div><dt>2025</dt><dd>Outlier-Robust Causal Discovery<small>LG Electronics CTO Seminar for Research Engineers</small></dd></div></dl>
       <h3>Skills &amp; languages</h3><p>Python, R, MATLAB, <span className="latex-logo" role="img" aria-label="LaTeX"><span aria-hidden="true">L<span className="latex-a">A</span>T<span className="latex-e">E</span>X</span></span></p><p>Korean (native), English (fluent), Japanese (intermediate)</p>
     </section>
     <Unobserved revealKey={hobbyReveal}/>
