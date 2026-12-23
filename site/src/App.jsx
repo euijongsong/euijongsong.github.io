@@ -88,6 +88,6 @@ export function App() {
         </div>
       </div>
     </section>
-    </main><footer><a href="#about">Back to top</a></footer>
+    </main><footer><a href="#about">Back to top</a><a className="travel-link" href="/travel/">Travel</a></footer>
   </div></>;
 }

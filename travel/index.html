@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103f3c"><meta name="referrer" content="no-referrer">
+<title>상하이의 크리스마스 · Travel</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf6ee;color:#173c37;font:16px/1.6 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header{background:#103f3c;color:#fff6e4;overflow:hidden}
+header>div,main,nav div{width:min(90%,760px);margin:auto;position:relative}
+header svg{position:absolute;right:0;bottom:0;width:min(48%,255px);opacity:.48}
+header>div{padding:26px 0 35px}header a{color:#f9dcab;text-decoration:none;font-size:14px}
+h1{margin:32px 0 4px;font-size:clamp(27px,5vw,44px);letter-spacing:-1px}header p,h1{position:relative}p{margin:0}small{font-size:13px}nav{background:#faf6eef7;border-bottom:1px solid #dbdacf;position:sticky;top:0;z-index:1}
+nav div{display:flex;justify-content:space-between}nav a{color:#174c46;text-decoration:none;font-size:14px;font-weight:700;padding:14px 0}
+section{scroll-margin-top:53px;padding:36px 0 0}
+h2{margin:4px 0 9px;font-size:25px}section>b{color:#a03940;letter-spacing:.12em;font-size:12px}
+section>p{color:#546660;font-size:15px}
+ol{padding:0;margin:16px 0 0;list-style:none;counter-reset:poi}
+li{padding:17px 0;display:grid;grid-template-columns:32px 1fr auto;gap:12px;align-items:center;border-bottom:1px solid #dbdacf}
+li:before{counter-increment:poi;content:counter(poi);font:italic 19px Georgia;color:#a03940;text-align:center;align-self:start;padding-top:2px}
+li small{display:block;color:#50645e;font-size:14px}
+li a{color:white;background:#176258;border-radius:9px;font-weight:650;padding:11px;font-size:13px;white-space:nowrap;text-decoration:none}
+li a:hover{background:#103f3c}footer{padding:36px 0;color:#63746a;font-size:14px}footer a{color:#176258}
+@media(max-width:500px){li{gap:7px;grid-template-columns:20px 1fr auto}header svg{opacity:.22}nav a{font-size:13px}}
+</style>
+<style>
+#snowhello{position:fixed;inset:0;z-index:99;display:grid;place-items:center;overflow:hidden;text-align:center;color:#622e35;background:radial-gradient(ellipse at center,#fff6ee,#ffdfd5 64%,#ffc7c0);cursor:pointer;animation:fadeSnow .4s 3.25s both}
+#snowhello svg{position:static;display:block;width:min(96vw,425px,63vh);height:auto;margin:auto;overflow:visible;opacity:1}
+#snowhello small{color:#ae3343;font:italic clamp(23px,6vw,34px) Georgia,serif;letter-spacing:0}
+#snowhello h2{font:750 clamp(22px,5vw,30px)/1.35 system-ui;letter-spacing:-1px;margin:2px auto 14px}
+#snowhello button{background:#963444;color:white;border:0;border-radius:28px;padding:11px 21px;font:650 14px system-ui;cursor:pointer}
+#snowhello .powder{animation:fallSnow 4s linear both}
+#snowhello .cub{transform-origin:180px 292px;animation:bearHop 3.25s both}
+#snowhello .face{transform-origin:180px 201px;animation:lookUp 3.2s both}
+#snowhello .fluff{transform-origin:227px 55px;animation:pom .55s ease-in-out infinite alternate}
+#snowhello .arm{transform-origin:241px 215px;animation:helloPaw 3.2s both}
+#snowhello .eye{transform-origin:180px 172px;animation:blinkBear 3.2s both}
+#snowhello .glint{animation:wish 3.2s both}
+#snowhello .twinkle{animation:shine .56s ease-in-out infinite alternate}
+@keyframes fadeSnow{from{opacity:1}to{opacity:0;visibility:hidden;pointer-events:none}}
+@keyframes fallSnow{from{transform:translate(-6px,-50px)}to{transform:translate(10px,55px)}}
+@keyframes bearHop{0%{transform:translateY(27px) scale(.7);opacity:0}14%,59%{transform:translateY(-20px) scale(.99,1.025);opacity:1}23%,50%,68%{transform:scale(1.03,.96)}30%,44%,78%,100%{transform:none}}
+@keyframes lookUp{0%,24%,65%,100%{transform:rotate(0)}38%,53%{transform:rotate(12deg)}80%,90%{transform:rotate(-5deg)}}
+@keyframes pom{to{transform:rotate(11deg)}}
+@keyframes helloPaw{0%,23%,88%,100%{transform:none}36%,52%,68%{transform:rotate(-107deg)}44%,60%,77%{transform:rotate(-72deg)}}
+@keyframes blinkBear{0%,23%,30%,64%,70%,100%{transform:scaleY(1)}26%,67%{transform:scaleY(.07)}}
+@keyframes wish{0%,62%{opacity:0}72%,100%{opacity:1}}
+@keyframes shine{to{opacity:.2}}
+@media print,(prefers-reduced-motion:reduce){#snowhello{display:none!important}}
+</style>
+</head><body id="top"><div id="snowhello" role="dialog" aria-label="크리스마스 인사" onclick="this.remove()"><div>
+<small>Christmas in Shanghai</small>
+<svg viewBox="0 0 360 329" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs><path id="starlet" d="M0 -14Q1 -1 11 0Q1 1 0 14Q-1 1 -11 0Q-1 -1 0 -14" fill="#f2ac42"/>
+<g id="fir"><path d="M0 -102L-23 -57H-15L-33 -22H-23L-38 0H38L23 -22H33L15 -57H23Z" fill="#78ac95"/><path d="M0 -102L-16 -71Q-11 -67 -5 -73Q1 -64 6 -73Q11 -67 16 -71Z" fill="white"/><circle cx="-10" cy="-49" r="4" fill="#cc4b52"/><circle cx="12" cy="-30" r="4" fill="#ffdf7a"/></g></defs>
+<g class="powder" fill="white"><circle cx="0" cy="-40" r="1.0" opacity=".85"/><circle cx="79" cy="21" r="1.55" opacity=".85"/><circle cx="158" cy="82" r="2.1" opacity=".85"/><circle cx="237" cy="143" r="2.6500000000000004" opacity=".85"/><circle cx="316" cy="204" r="1.0" opacity=".85"/><circle cx="35" cy="265" r="1.55" opacity=".85"/><circle cx="114" cy="-26" r="2.1" opacity=".85"/><circle cx="193" cy="35" r="2.6500000000000004" opacity=".85"/><circle cx="272" cy="96" r="1.0" opacity=".85"/><circle cx="351" cy="157" r="1.55" opacity=".85"/><circle cx="70" cy="218" r="2.1" opacity=".85"/><circle cx="149" cy="279" r="2.6500000000000004" opacity=".85"/><circle cx="228" cy="-12" r="1.0" opacity=".85"/><circle cx="307" cy="49" r="1.55" opacity=".85"/><circle cx="26" cy="110" r="2.1" opacity=".85"/><circle cx="105" cy="171" r="2.6500000000000004" opacity=".85"/><circle cx="184" cy="232" r="1.0" opacity=".85"/><circle cx="263" cy="293" r="1.55" opacity=".85"/><circle cx="342" cy="2" r="2.1" opacity=".85"/><circle cx="61" cy="63" r="2.6500000000000004" opacity=".85"/><circle cx="140" cy="124" r="1.0" opacity=".85"/><circle cx="219" cy="185" r="1.55" opacity=".85"/><circle cx="298" cy="246" r="2.1" opacity=".85"/><circle cx="17" cy="307" r="2.6500000000000004" opacity=".85"/><circle cx="96" cy="16" r="1.0" opacity=".85"/><circle cx="175" cy="77" r="1.55" opacity=".85"/><circle cx="254" cy="138" r="2.1" opacity=".85"/><circle cx="333" cy="199" r="2.6500000000000004" opacity=".85"/><circle cx="52" cy="260" r="1.0" opacity=".85"/><circle cx="131" cy="-31" r="1.55" opacity=".85"/><circle cx="210" cy="30" r="2.1" opacity=".85"/><circle cx="289" cy="91" r="2.6500000000000004" opacity=".85"/><circle cx="8" cy="152" r="1.0" opacity=".85"/><circle cx="87" cy="213" r="1.55" opacity=".85"/><circle cx="166" cy="274" r="2.1" opacity=".85"/><circle cx="245" cy="-17" r="2.6500000000000004" opacity=".85"/><circle cx="324" cy="44" r="1.0" opacity=".85"/><circle cx="43" cy="105" r="1.55" opacity=".85"/><circle cx="122" cy="166" r="2.1" opacity=".85"/><circle cx="201" cy="227" r="2.6500000000000004" opacity=".85"/><circle cx="280" cy="288" r="1.0" opacity=".85"/><circle cx="359" cy="-3" r="1.55" opacity=".85"/><circle cx="78" cy="58" r="2.1" opacity=".85"/><circle cx="157" cy="119" r="2.6500000000000004" opacity=".85"/><circle cx="236" cy="180" r="1.0" opacity=".85"/><circle cx="315" cy="241" r="1.55" opacity=".85"/><circle cx="34" cy="302" r="2.1" opacity=".85"/><circle cx="113" cy="11" r="2.6500000000000004" opacity=".85"/><circle cx="192" cy="72" r="1.0" opacity=".85"/><circle cx="271" cy="133" r="1.55" opacity=".85"/><circle cx="350" cy="194" r="2.1" opacity=".85"/><circle cx="69" cy="255" r="2.6500000000000004" opacity=".85"/><circle cx="148" cy="-36" r="1.0" opacity=".85"/><circle cx="227" cy="25" r="1.55" opacity=".85"/></g>
+<use href="#fir" transform="translate(54 277) scale(.87)"/><use href="#fir" transform="translate(304 279) scale(.61)"/>
+<ellipse cx="180" cy="288" rx="160" ry="22" fill="#fffaf7"/><ellipse cx="180" cy="292" rx="56" ry="8" fill="#edc6c0"/>
+<use href="#starlet" x="56" y="130"/><use href="#starlet" x="301" y="89" class="twinkle"/>
+<g class="cub" fill="#fffefd" stroke="#201b1c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M122 199Q108 229 122 251Q128 269 154 274C155 293 175 297 180 280C184 297 206 293 206 275Q235 268 240 242L235 196Z"/>
+<path d="M118 200C99 224 105 248 118 247Q132 248 134 231"/>
+<g class="arm"><path d="M243 202C261 224 256 249 242 247Q229 245 226 230"/></g>
+<path d="M192 220L202 254L223 248L211 212" fill="#c83448"/><path d="M200 242L218 236" stroke="#fff1df" stroke-width="6"/>
+<path d="M118 200Q180 217 240 200Q247 218 230 221Q180 232 128 220Q113 218 118 200" fill="#d6384c"/>
+<circle cx="193" cy="221" r="7" fill="#ffcf64" stroke-width="2"/>
+<g class="face">
+<path d="M108 116Q93 100 94 87Q109 63 136 82Q179 64 224 82Q248 63 266 87Q264 101 251 115Q263 134 258 177Q272 201 244 206Q213 211 179 209Q143 211 114 205Q90 199 102 178Q96 141 108 116Z"/>
+<path d="M94 88L107 111M252 113L266 88" stroke="#fffefd" stroke-width="6"/>
+<path d="M104 102Q108 96 115 94M246 94Q253 96 256 102" fill="none"/>
+<path d="M120 151Q125 147 131 149M229 149Q236 148 240 152" fill="none"/>
+<g fill="#ffb8b4" stroke="none"><ellipse cx="125" cy="185" rx="12" ry="8"/><ellipse cx="235" cy="185" rx="12" ry="8"/></g>
+<g class="eye" fill="#100e10" stroke="none"><circle cx="127" cy="171" r="8"/><circle cx="233" cy="171" r="8"/>
+<g class="glint"><circle cx="127" cy="171" r="10"/><circle cx="233" cy="171" r="10"/><g fill="white"><circle cx="124" cy="168" r="4.4"/><circle cx="130" cy="175" r="2.7"/><circle cx="230" cy="168" r="4.4"/><circle cx="236" cy="175" r="2.7"/></g></g></g>
+<path d="M180 194C159 184 149 218 180 210C210 218 201 184 180 194Z"/><path d="M174 194C174 190 186 190 186 194Q180 203 174 194Z" fill="#161316" stroke-width="1"/>
+<path d="M123 76Q142 22 196 20Q225 17 249 54L220 52L225 88Z" fill="#de354b"/>
+<path d="M221 52L212 43" fill="none"/>
+<g class="fluff"><circle cx="250" cy="57" r="15"/></g>
+<path d="M120 68Q168 52 224 70Q238 74 227 92Q172 75 123 91Q107 84 120 68Z"/>
+<g fill="#3a8963" stroke-width="1.7"><path d="M143 75Q127 76 126 61Q143 62 143 75M143 75Q144 61 158 60Q157 73 143 75"/></g><circle cx="143" cy="76" r="5.2" fill="#dc3546" stroke-width="1.7"/>
+</g></g>
+<g class="glint"><use href="#starlet" x="76" y="168"/><use href="#starlet" x="289" y="146"/></g></svg>
+<h2>상하이 크리스마스 산책</h2><button type="button">코스 바로 보기　→</button></div></div>
+<script>(()=>{const x=document.getElementById('snowhello');if(location.hash||matchMedia('(prefers-reduced-motion: reduce)').matches)x.remove();else{const close=e=>{if(e.key==='Escape')x.remove()};document.addEventListener('keydown',close);setTimeout(()=>{x.remove();document.removeEventListener('keydown',close)},3650)}})()</script><header><div><svg viewBox="0 0 260 180" fill="none" stroke="#f5ce8d" stroke-width="2"><path d="M0 168H260M12 168V131H43V168M64 168L90 106V50L94 8L98 50V106L124 168M94 168V114M141 168V66L166 46V168M176 168V30L195 41V168M211 168V99H249V168"/><g fill="#ad5141"><circle cx="94" cy="107" r="19"/><circle cx="94" cy="49" r="11"/></g><path d="M30 47h20M40 37v20M220 51h24M232 39v24"/></svg><a href="/">← Home</a>
+<h1>상하이의 크리스마스</h1><p>겨울에 걷기 좋은 상하이 세 코스</p></div></header>
+<nav><div><a href="#jingan">징안구</a><a href="#nanjing">난징동루</a><a href="#bund">우캉루 · 와이탄</a></div></nav>
+<main><section id="jingan"><b>ROUTE 01</b><h2>징안구의 겨울 산책</h2><p>징안 조이시티에서 장위안까지는 차로 이동하고, 장위안에서 타이구후이까지 걸어요.</p><ol>
+<li><div><strong>징안 조이시티</strong><small>북관의 캐릭터 팝업은 시즌별로 달라요.</small></div><a href="https://uri.amap.com/search?keyword=%E4%B8%8A%E6%B5%B7%E9%9D%99%E5%AE%89%E5%A4%A7%E6%82%A6%E5%9F%8E%E5%8C%97%E5%BA%A7&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="징안 조이시티 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>장위안</strong><small>마오밍베이루 입구에서 스쿠먼 골목을 따라 동쪽으로.</small></div><a href="https://uri.amap.com/search?keyword=%E5%BC%A0%E5%9B%AD%20%E8%8C%82%E5%90%8D%E5%8C%97%E8%B7%AF258%E5%8F%B7&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="장위안 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>타이구후이</strong><small>남광장의 겨울 장식과 배 모양의 루이호.</small></div><a href="https://uri.amap.com/search?keyword=%E5%85%B4%E4%B8%9A%E5%A4%AA%E5%8F%A4%E6%B1%87%20%E8%B7%AF%E6%98%93%E5%8F%B7&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="타이구후이 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>무쓰지 난징시루점</strong><small>워터 헤드스파를 원하면 먼저 예약하세요.</small></div><a href="https://uri.amap.com/search?keyword=%E6%B2%90%E5%9B%9B%E5%AD%A3%20%E5%8D%97%E4%BA%AC%E8%A5%BF%E8%B7%AF%E5%BA%97%20%E5%90%B4%E6%B1%9F%E8%B7%AF158%E5%8F%B7%E4%B8%AD%E5%88%9B%E5%A4%A7%E5%8E%A6806&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="무쓰지 난징시루점 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+</ol></section>
+<section id="nanjing"><b>ROUTE 02</b><h2>난징동루의 저녁</h2><p>인민광장에서 와이탄 방향으로 걷는 코스예요. 식당 대기가 길면 문 닫는 시간이 이른 매장부터 들러요.</p><ol>
+<li><div><strong>헌지우이치엔</strong><small>제일백화점 B관 6층에서 양꼬치와 볶음밥.</small></div><a href="https://uri.amap.com/search?keyword=%E5%BE%88%E4%B9%85%E4%BB%A5%E5%89%8D%E7%BE%8A%E8%82%89%E4%B8%B2%20%E5%8D%97%E4%BA%AC%E8%B7%AF%E7%AC%AC%E4%B8%80%E7%99%BE%E8%B4%A7%E5%BA%97&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="헌지우이치엔 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>미니소랜드</strong><small>난징동루 479호 · 캐릭터 굿즈와 기념품.</small></div><a href="https://uri.amap.com/search?keyword=MINISO%20LAND%E5%85%A8%E7%90%83%E5%A3%B9%E5%8F%B7%E5%BA%97%20%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF479%E5%8F%B7&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="미니소랜드 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>치이카와 플래그십</strong><small>난징동루 139호 · 상하이 한정 상품.</small></div><a href="https://uri.amap.com/search?keyword=%E5%90%89%E4%BC%8A%E5%8D%A1%E5%93%87%E4%B8%8A%E6%B5%B7%E6%97%97%E8%88%B0%E5%BA%97%20%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF139%E5%8F%B7&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="치이카와 플래그십 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+</ol></section>
+<section id="bund"><b>ROUTE 03</b><h2>우캉루에서 와이탄까지</h2><p>우캉루와 안푸루는 도보로, 마당루까지는 택시로 이동해요. 해가 지면 예원과 강변을 추천해요.</p><ol>
+<li><div><strong>우캉맨션</strong><small>외관을 보고 우캉루를 따라 북쪽으로 걸어요.</small></div><a href="https://uri.amap.com/search?keyword=%E6%AD%A6%E5%BA%B7%E5%A4%A7%E6%A5%BC&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="우캉맨션 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>하메이 · 안푸루</strong><small>향수와 화장품을 구경하고 카페에서 잠시 쉬어 가요.</small></div><a href="https://uri.amap.com/search?keyword=HARMAY%E8%AF%9D%E6%A2%85%20%E6%AD%A6%E5%BA%B7%E8%B7%AF55%E5%8F%B7&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="하메이 · 안푸루 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>점도덕</strong><small>마당루 중하이환위후이 지하 1층 · 새우 홍미창펀.</small></div><a href="https://uri.amap.com/search?keyword=%E7%82%B9%E9%83%BD%E5%BE%B7%20%E4%B8%AD%E6%B5%B7%E7%8E%AF%E5%AE%87%E8%8D%9F%E5%BA%97%20%E9%BB%84%E9%99%82%E5%8D%97%E8%B7%AF838%E5%BC%84&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="점도덕 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>신천지</strong><small>마당루에서 북쪽으로 이어지는 골목과 카페.</small></div><a href="https://uri.amap.com/search?keyword=%E6%96%B0%E5%A4%A9%E5%9C%B0%20%E9%A9%AC%E5%BD%93%E8%B7%AF&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="신천지 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>예원 상점가</strong><small>구곡교와 호심정 주변의 저녁 풍경.</small></div><a href="https://uri.amap.com/search?keyword=%E8%B1%AB%E5%9B%AD%E5%95%86%E5%9F%8E%20%E4%B9%9D%E6%9B%B2%E6%A1%A5&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="예원 상점가 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>와이탄</strong><small>푸저우루에서 강변으로 나가 남쪽으로 산책해요.</small></div><a href="https://uri.amap.com/search?keyword=%E5%A4%96%E6%BB%A9%20%E7%A6%8F%E5%B7%9E%E8%B7%AF&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="와이탄 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+<li><div><strong>다후춘</strong><small>아침에 방문한다면 새우 성젠바오와 카레 소고기탕.</small></div><a href="https://uri.amap.com/search?keyword=%E5%A4%A7%E5%A3%B6%E6%98%A5%20%E5%9B%9B%E5%B7%9D%E4%B8%AD%E8%B7%AF136%E5%8F%B7&amp;city=上海&amp;src=travel&amp;callnative=1" aria-label="다후춘 고덕지도 열기" target="_blank" rel="noopener noreferrer">고덕지도 ↗</a></li>
+</ol></section>
+<footer><a href="#top">맨 위로 ↑</a>　·　<a href="/">Home</a></footer></main></body></html>
