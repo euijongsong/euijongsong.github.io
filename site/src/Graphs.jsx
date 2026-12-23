@@ -206,10 +206,13 @@ export function Unobserved({revealKey=0}) {
         {paths.map(edge=><path key={edge.id} d={edge.d} data-from={edge.from} data-to={edge.to} className={`hobby-edge${route.ids.includes(edge.id)?' is-active':''}`} markerEnd="url(#hobby-arrow)" mask={`url(#hobby-reveal-${edge.id})`}/>)}
         {pulse&&route.path&&<Signal key={pulse.sequence} path={route.path} duration={pulse.duration}/>}
       </svg>
-      <div className="hobby-list">{hobbies.map((hobby,i)=><button key={hobby.id} type="button" style={{'--x':`${hobby.x}%`,'--y':`${hobby.y}%`}} className={`hobby-node${pulse?.index===i?' is-active':''}`} onClick={()=>activate(i)}>
+      <div className="hobby-list">{hobbies.map((hobby,i)=>{
+        const travel=hobby.id==='travel';
+        const Node=travel?'a':'button';
+        return <Node key={hobby.id} {...(travel?{href:'/travel/'}:{type:'button',onClick:()=>activate(i)})} style={{'--x':`${hobby.x}%`,'--y':`${hobby.y}%`}} className={`hobby-node${pulse?.index===i?' is-active':''}`}>
         <span className="hobby-label">{hobby.label}</span>
         <span className="hobby-orb" aria-hidden="true"><span key={pulse?.index===i?pulse.sequence:0} className="hobby-emoji">{hobby.emoji}</span>{pulse?.index===i&&<span key={`ring-${pulse.sequence}`} className="hobby-ring"/>}</span>
-      </button>)}</div>
+      </Node>;})}</div>
       <button type="button" ref={target} className={`hobby-target${activeNodes.includes('research')?' is-active':''}`} onClick={()=>activate('research')}><span>Research</span></button>
     </div>
   </section>;

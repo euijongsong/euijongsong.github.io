@@ -77,6 +77,4 @@ html{scroll-behavior:smooth}
 .contact-profiles a{gap:6px}
 @media(max-width:600px){.contact-links{align-items:flex-start;flex-direction:column;gap:8px}.contact-email{font-size:17px}.contact-profiles{border-left:0;padding-left:0;gap:28px}}
 
-footer{display:flex;justify-content:space-between;align-items:center}
-footer .travel-link{color:var(--muted);font-size:14px;text-decoration:none}
-footer .travel-link:hover{text-decoration:underline}
+a.hobby-node,a.hobby-node:hover{text-decoration:none}
