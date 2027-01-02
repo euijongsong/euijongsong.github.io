@@ -12,9 +12,9 @@ const publications=[
   {title:'Plants recognize identity and intensity of herbivores to adaptively reconfigure metabolism',authors:['Min-Soo Choi','Myungju Go','Hyeok Gyun Son','Donguk Shin','Euijong Song','Jong-Hoon Noh','Gwanhyeong Yu','Yoonkyoung Choi','Gunwoong Park','Youngsung Joo'],year:2026,venue:'Nature Communications',links:[['Journal','https://www.nature.com/articles/s41467-026-77688-6']]},
 ];
 const news=[
-  ['Dec 2026','Three papers accepted to ICLR 2027.'],
-  ['Dec 2026','Talk on discrete score matching at the Korean Statistical Society Winter Conference.'],
-  ['Nov 2026','Paper on measurement-error variance accepted to JASA.'],
+  ['Dec 2026','Three of our papers got accepted to ICLR 2027!'],
+  ['Dec 2026','I gave a talk on discrete score matching at the Korean Statistical Society Winter Conference!'],
+  ['Nov 2026','Our paper on measurement-error variance got accepted to JASA!'],
 ];
 function Paper({paper}) {
   const main=paper.links[0]?.[1];
