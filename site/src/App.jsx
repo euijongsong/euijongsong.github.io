@@ -12,9 +12,9 @@ const publications=[
   {title:'Plants recognize identity and intensity of herbivores to adaptively reconfigure metabolism',authors:['Min-Soo Choi','Myungju Go','Hyeok Gyun Son','Donguk Shin','Euijong Song','Jong-Hoon Noh','Gwanhyeong Yu','Yoonkyoung Choi','Gunwoong Park','Youngsung Joo'],year:2026,venue:'Nature Communications',links:[['Journal','https://www.nature.com/articles/s41467-026-77688-6']]},
 ];
 const news=[
-  ['Dec 2026','Three of our papers got accepted to ICLR 2027!'],
+  ['Dec 2026','Three first-author papers got accepted to ICLR 2027!'],
   ['Dec 2026','I gave a talk on discrete score matching at the Korean Statistical Society Winter Conference!'],
-  ['Nov 2026','Our paper on measurement-error variance got accepted to JASA!'],
+  ['Nov 2026',<>Our paper on <a className="inline-link" href="https://doi.org/10.1080/01621459.2026.2766219" target="_blank" rel="noreferrer">identifiability of measurement-error variance</a> got accepted to JASA!</>],
 ];
 function Paper({paper}) {
   const main=paper.links[0]?.[1];
@@ -74,7 +74,7 @@ export function App() {
       <div id="research" tabIndex="-1" aria-label="Research interests"><p>My research focuses on making <span className="keep-together">non-identifiable</span> quantities, such as causal graphs and <span className="keep-together">measurement-error</span> variances, identifiable under realistic assumptions. I study structural causal models beyond additive noise and develop <span className="keep-together">deep-learning</span> methods for causal discovery.</p></div>
     </section><DAG observed={observed} onObserve={observeU}/></div>
     <section id="news" tabIndex="-1" className="news" aria-labelledby="news-title"><div className="section-heading"><h2 id="news-title">News</h2></div>
-      <dl className="news-list">{news.map(([date,text])=><div key={text}><dt>{date}</dt><dd>{text}</dd></div>)}</dl>
+      <dl className="news-list">{news.map(([date,text],i)=><div key={i}><dt>{date}</dt><dd>{text}</dd></div>)}</dl>
     </section>
     <section id="papers" tabIndex="-1" className="papers" aria-labelledby="papers-title"><div className="section-heading"><h2 id="papers-title">Papers</h2></div>
       {[...new Set(publications.map(paper=>paper.year))].map(year=><div key={year} className="paper-group"><h3 className="paper-year">{year}</h3>
